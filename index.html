@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ateeb Gul | Scholarly Editing, Proofreading & Indexing</title>
+
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+
+  <style>
+
+    :root {
+
+      --navy: #0F1F2E;
+
+      --ink: #1E2933;
+
+      --slate: #5D6B78;
+
+      --cream: #F7F1E8;
+
+      --sand: #E9D8BE;
+
+      --copper: #C46A3A;
+
+      --teal: #2F7D7E;
+
+      --white: #FFFFFF;
+
+      --line: rgba(15,31,46,.12);
+
+      --shadow: 0 24px 70px rgba(15,31,46,.12);
+
+    }
+
+
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+
+
+    html {
+
+      scroll-behavior: smooth;
+
+    }
+
+
+
+    body {
+
+      font-family: "Inter", sans-serif;
+
+      background: var(--cream);
+
+      color: var(--ink);
+
+      line-height: 1.7;
+
+    }
+
+
+
+    a {
+
+      color: inherit;
+
+      text-decoration: none;
+
+    }
+
+
+
+    .container {
+
+      width: min(1120px, 90%);
+
+      margin: auto;
+
+    }
+
+
+
+    nav {
+
+      position: fixed;
+
+      top: 0;
+
+      width: 100%;
+
+      z-index: 10;
+
+      background: rgba(247,241,232,.86);
+
+      backdrop-filter: blur(18px);
+
+      border-bottom: 1px solid var(--line);
+
+    }
+
+
+
+    .nav-inner {
+
+      height: 78px;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+    }
+
+
+
+    .brand {
+
+      font-family: "Playfair Display", serif;
+
+      font-size: 1.55rem;
+
+      font-weight: 700;
+
+      color: var(--navy);
+
+    }
+
+
+
+    .nav-links {
+
+      display: flex;
+
+      gap: 30px;
+
+      align-items: center;
+
+      font-size: .88rem;
+
+      font-weight: 600;
+
+      letter-spacing: .04em;
+
+      text-transform: uppercase;
+
+      color: var(--slate);
+
+    }
+
+
+
+    .nav-links a:hover {
+
+      color: var(--copper);
+
+    }
+
+
+
+    .nav-cta {
+
+      background: var(--navy);
+
+      color: white;
+
+      padding: 11px 18px;
+
+      border-radius: 999px;
+
+    }
+
+
+
+    .nav-cta:hover {
+
+      background: var(--copper);
+
+      color: white;
+
+    }
+
+
+
+    .hero {
+
+      padding: 150px 0 90px;
+
+      background:
+
+        radial-gradient(circle at top right, rgba(47,125,126,.22), transparent 34%),
+
+        radial-gradient(circle at top left, rgba(196,106,58,.18), transparent 28%),
+
+        var(--cream);
+
+    }
+
+
+
+    .hero-grid {
+
+      display: grid;
+
+      grid-template-columns: 1.15fr .85fr;
+
+      gap: 64px;
+
+      align-items: center;
+
+    }
+
+
+
+    .eyebrow {
+
+      display: inline-flex;
+
+      gap: 10px;
+
+      align-items: center;
+
+      color: var(--teal);
+
+      font-weight: 700;
+
+      text-transform: uppercase;
+
+      letter-spacing: .12em;
+
+      font-size: .78rem;
+
+      margin-bottom: 24px;
+
+    }
+
+
+
+    .eyebrow::before {
+
+      content: "";
+
+      width: 36px;
+
+      height: 2px;
+
+      background: var(--teal);
+
+      display: inline-block;
+
+    }
+
+
+
+    h1, h2, h3 {
+
+      font-family: "Playfair Display", serif;
+
+      color: var(--navy);
+
+      line-height: 1.08;
+
+    }
+
+
+
+    h1 {
+
+      font-size: clamp(3.2rem, 7vw, 6.2rem);
+
+      letter-spacing: -.04em;
+
+      margin-bottom: 28px;
+
+    }
+
+
+
+    .hero-text {
+
+      font-size: 1.22rem;
+
+      color: var(--slate);
+
+      max-width: 680px;
+
+      margin-bottom: 34px;
+
+    }
+
+
+
+    .buttons {
+
+      display: flex;
+
+      gap: 16px;
+
+      flex-wrap: wrap;
+
+      margin-bottom: 36px;
+
+    }
+
+
+
+    .btn {
+
+      padding: 15px 24px;
+
+      border-radius: 999px;
+
+      font-weight: 700;
+
+      transition: .25s ease;
+
+    }
+
+
+
+    .btn-primary {
+
+      background: var(--copper);
+
+      color: white;
+
+      box-shadow: 0 14px 30px rgba(196,106,58,.25);
+
+    }
+
+
+
+    .btn-primary:hover {
+
+      transform: translateY(-2px);
+
+      background: #AD572B;
+
+    }
+
+
+
+    .btn-secondary {
+
+      border: 1px solid var(--line);
+
+      color: var(--navy);
+
+      background: rgba(255,255,255,.55);
+
+    }
+
+
+
+    .btn-secondary:hover {
+
+      background: white;
+
+      transform: translateY(-2px);
+
+    }
+
+
+
+    .proof {
+
+      display: flex;
+
+      gap: 22px;
+
+      flex-wrap: wrap;
+
+      color: var(--slate);
+
+      font-size: .95rem;
+
+    }
+
+
+
+    .proof strong {
+
+      display: block;
+
+      color: var(--navy);
+
+      font-size: 1.3rem;
+
+    }
+
+
+
+    .hero-card {
+
+      background: rgba(255,255,255,.76);
+
+      border: 1px solid rgba(255,255,255,.8);
+
+      border-radius: 34px;
+
+      padding: 36px;
+
+      box-shadow: var(--shadow);
+
+      position: relative;
+
+      overflow: hidden;
+
+    }
+
+
+
+    .hero-card::before {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 0 0 auto 0;
+
+      height: 8px;
+
+      background: linear-gradient(90deg, var(--teal), var(--copper), var(--sand));
+
+    }
+
+
+
+    .card-label {
+
+      color: var(--copper);
+
+      font-weight: 800;
+
+      font-size: .8rem;
+
+      text-transform: uppercase;
+
+      letter-spacing: .12em;
+
+      margin-bottom: 18px;
+
+    }
+
+
+
+    .hero-card h2 {
+
+      font-size: 2.2rem;
+
+      margin-bottom: 20px;
+
+    }
+
+
+
+    .service-list {
+
+      display: grid;
+
+      gap: 14px;
+
+      margin-top: 24px;
+
+    }
+
+
+
+    .service-list div {
+
+      background: var(--cream);
+
+      border: 1px solid var(--line);
+
+      border-radius: 18px;
+
+      padding: 16px 18px;
+
+      font-weight: 700;
+
+      color: var(--navy);
+
+    }
+
+
+
+    .logos {
+
+      background: var(--navy);
+
+      color: rgba(255,255,255,.72);
+
+      padding: 30px 0;
+
+    }
+
+
+
+    .logos-inner {
+
+      display: grid;
+
+      grid-template-columns: repeat(6, 1fr);
+
+      gap: 22px;
+
+      align-items: center;
+
+      text-align: center;
+
+      font-size: .78rem;
+
+      font-weight: 800;
+
+      letter-spacing: .12em;
+
+      text-transform: uppercase;
+
+    }
+
+
+
+    section {
+
+      padding: 96px 0;
+
+    }
+
+
+
+    .section-head {
+
+      max-width: 720px;
+
+      margin-bottom: 48px;
+
+    }
+
+
+
+    .section-head h2 {
+
+      font-size: clamp(2.5rem, 5vw, 4rem);
+
+      letter-spacing: -.035em;
+
+      margin-bottom: 18px;
+
+    }
+
+
+
+    .section-head p {
+
+      color: var(--slate);
+
+      font-size: 1.08rem;
+
+    }
+
+
+
+    .about {
+
+      background: white;
+
+    }
+
+
+
+    .about-grid {
+
+      display: grid;
+
+      grid-template-columns: .85fr 1.15fr;
+
+      gap: 54px;
+
+      align-items: start;
+
+    }
+
+
+
+    .portrait-wrap {
+
+      position: sticky;
+
+      top: 110px;
+
+    }
+
+
+
+    .portrait-frame {
+
+      position: relative;
+
+      border-radius: 34px;
+
+      padding: 12px;
+
+      background: linear-gradient(145deg, rgba(47,125,126,.35), rgba(196,106,58,.28), rgba(233,216,190,.7));
+
+      box-shadow: var(--shadow);
+
+    }
+
+
+
+    .portrait {
+
+      width: 100%;
+
+      display: block;
+
+      border-radius: 26px;
+
+      aspect-ratio: 4 / 5;
+
+      object-fit: cover;
+
+      object-position: center top;
+
+      filter: saturate(.92) contrast(1.03) brightness(.98);
+
+    }
+
+
+
+    .portrait-caption {
+
+      margin-top: 18px;
+
+      background: var(--navy);
+
+      color: rgba(255,255,255,.86);
+
+      border-radius: 22px;
+
+      padding: 20px 22px;
+
+      font-weight: 600;
+
+      box-shadow: 0 16px 40px rgba(15,31,46,.12);
+
+    }
+
+
+
+    .portrait-caption strong {
+
+      display: block;
+
+      color: white;
+
+      font-family: "Playfair Display", serif;
+
+      font-size: 1.55rem;
+
+      line-height: 1.15;
+
+      margin-bottom: 8px;
+
+    }
+
+
+
+    .about-copy p {
+
+      margin-bottom: 22px;
+
+      color: var(--slate);
+
+      font-size: 1.05rem;
+
+    }
+
+
+
+    .services-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 22px;
+
+    }
+
+
+
+    .service-card {
+
+      background: white;
+
+      border: 1px solid var(--line);
+
+      border-radius: 28px;
+
+      padding: 28px;
+
+      box-shadow: 0 16px 40px rgba(15,31,46,.06);
+
+      transition: .25s ease;
+
+    }
+
+
+
+    .service-card:hover {
+
+      transform: translateY(-6px);
+
+      box-shadow: var(--shadow);
+
+    }
+
+
+
+    .number {
+
+      width: 42px;
+
+      height: 42px;
+
+      border-radius: 50%;
+
+      display: grid;
+
+      place-items: center;
+
+      background: rgba(47,125,126,.12);
+
+      color: var(--teal);
+
+      font-weight: 800;
+
+      margin-bottom: 20px;
+
+    }
+
+
+
+    .service-card h3 {
+
+      font-size: 1.55rem;
+
+      margin-bottom: 12px;
+
+    }
+
+
+
+    .service-card p {
+
+      color: var(--slate);
+
+      font-size: .97rem;
+
+    }
+
+
+
+    .specialties {
+
+      background: linear-gradient(135deg, #102233, #16364B);
+
+      color: white;
+
+    }
+
+
+
+    .specialties h2 {
+
+      color: white;
+
+    }
+
+
+
+    .specialties .section-head p {
+
+      color: rgba(255,255,255,.7);
+
+    }
+
+
+
+    .chips {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 14px;
+
+    }
+
+
+
+    .chip {
+
+      padding: 13px 18px;
+
+      border-radius: 999px;
+
+      background: rgba(255,255,255,.1);
+
+      border: 1px solid rgba(255,255,255,.16);
+
+      color: rgba(255,255,255,.86);
+
+      font-weight: 600;
+
+    }
+
+
+
+    .projects {
+
+      background: #FBF8F2;
+
+    }
+
+
+
+    .projects-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 24px;
+
+    }
+
+
+
+    .project {
+
+      background: white;
+
+      border: 1px solid var(--line);
+
+      border-radius: 28px;
+
+      padding: 28px;
+
+      min-height: 220px;
+
+      display: flex;
+
+      flex-direction: column;
+
+      justify-content: space-between;
+
+    }
+
+
+
+    .project h3 {
+
+      font-size: 1.45rem;
+
+      margin-bottom: 14px;
+
+    }
+
+
+
+    .project p {
+
+      color: var(--slate);
+
+      font-size: .96rem;
+
+    }
+
+
+
+    .tag {
+
+      display: inline-block;
+
+      margin-top: 22px;
+
+      color: var(--copper);
+
+      font-size: .78rem;
+
+      font-weight: 800;
+
+      text-transform: uppercase;
+
+      letter-spacing: .12em;
+
+    }
+
+
+
+    .contact {
+
+      background:
+
+        radial-gradient(circle at top right, rgba(196,106,58,.25), transparent 28%),
+
+        var(--navy);
+
+      color: white;
+
+      text-align: center;
+
+    }
+
+
+
+    .contact h2 {
+
+      color: white;
+
+      font-size: clamp(2.6rem, 6vw, 4.5rem);
+
+      margin-bottom: 18px;
+
+    }
+
+
+
+    .contact p {
+
+      color: rgba(255,255,255,.76);
+
+      max-width: 680px;
+
+      margin: 0 auto 32px;
+
+      font-size: 1.08rem;
+
+    }
+
+
+
+    .email {
+
+      display: inline-block;
+
+      background: white;
+
+      color: var(--navy);
+
+      padding: 16px 26px;
+
+      border-radius: 999px;
+
+      font-weight: 800;
+
+    }
+
+
+
+    footer {
+
+      background: #08131D;
+
+      color: rgba(255,255,255,.56);
+
+      padding: 32px 0;
+
+      font-size: .9rem;
+
+    }
+
+
+
+    .footer-inner {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      gap: 20px;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    @media (max-width: 920px) {
+
+      .hero-grid,
+
+      .about-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+
+      .services-grid,
+
+      .projects-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+      }
+
+
+
+      .logos-inner {
+
+        grid-template-columns: repeat(2, 1fr);
+
+      }
+
+
+
+      .nav-links {
+
+        display: none;
+
+      }
+
+
+
+      .portrait-wrap {
+
+        position: static;
+
+        max-width: 520px;
+
+      }
+
+    }
+
+
+
+    @media (max-width: 620px) {
+
+      .services-grid,
+
+      .projects-grid {
+
+        grid-template-columns: 1fr;
+
+      }
+
+
+
+      .hero {
+
+        padding-top: 125px;
+
+      }
+
+
+
+      .proof {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+      }
+
+    }
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <nav>
+
+    <div class="container nav-inner">
+
+      <a class="brand" href="#">Ateeb Gul</a>
+
+      <div class="nav-links">
+
+        <a href="#about">About</a>
+
+        <a href="#services">Services</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact" class="nav-cta">Inquire</a>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+
+
+  <header class="hero">
+
+    <div class="container hero-grid">
+
+      <div>
+
+        <div class="eyebrow">Scholarly Editing · Proofreading · Indexing</div>
+
+
+
+        <h1>Editorial precision for serious scholarship.</h1>
+
+
+
+        <p class="hero-text">
+
+As a copyeditor and proofreader, I help academics, authors,
+
+and publishers bring out the strongest version of their manuscripts.
+
+I edit for clarity, structure, argumentation, flow, grammar,
+
+paragraph transitions, sentence rhythm, transliteration, punctuation, and references.
+
+</p>
+
+
+
+        <div class="buttons">
+
+          <a class="btn btn-primary" href="#contact">Request a Quote</a>
+
+          <a class="btn btn-secondary" href="#projects">View Selected Work</a>
+
+        </div>
+
+
+
+        <div class="proof">
+
+          <div><strong>10+ years</strong> editorial experience</div>
+
+          <div><strong>PhD</strong> Religion, Boston University</div>
+
+          <div><strong>MA</strong> Editorial Studies</div>
+
+        </div>
+
+      </div>
+
+
+
+      <aside class="hero-card">
+
+        <div class="card-label">For scholars, presses, and authors</div>
+
+        <h2>Publishing-level editorial support.</h2>
+
+        <p>
+
+          Specialist support for academic books, humanities manuscripts,
+
+          multilingual scholarship, citations, transliteration, and indexes.
+
+        </p>
+
+
+
+        <div class="service-list">
+
+          <div>Copyediting</div>
+
+          <div>Proofreading</div>
+
+          <div>Scholarly Indexing</div>
+
+          <div>Manuscript Preparation</div>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+  </header>
+
+
+
+  <div class="logos">
+
+    <div class="container logos-inner">
+
+      <div>Oxford University Press</div>
+
+      <div>Princeton University Press</div>
+
+      <div>Stanford University Press</div>
+
+      <div>DeGruyter Brill</div>
+
+      <div>Routledge</div>
+
+      <div>Syracuse University Press</div>
+
+      <div>Cambridge University Press</div>
+
+      <div>Rowman & Littlefield</div>
+
+    </div>
+
+  </div>
+
+
+
+  <section class="about" id="about">
+
+    <div class="container about-grid">
+
+      <div class="portrait-wrap">
+
+        <div class="portrait-frame">
+
+          <img src="ateeb.jpg" alt="Portrait of Ateeb Gul" class="portrait">
+
+        </div>
+
+
+
+        <div class="portrait-caption">
+
+          <strong>Ateeb Gul</strong>
+
+          Editor · Scholar · Publishing Professional
+
+        </div>
+
+      </div>
+
+
+
+      <div class="about-copy">
+
+        <div class="section-head">
+
+          <h2>About</h2>
+
+        </div>
+
+
+
+        <p>
+
+          I am a freelance editor specializing in academic and nonfiction
+
+          manuscripts, with particular expertise in religion, Islamic studies,
+
+          history, South Asian studies, literary studies, and the humanities.
+
+        </p>
+
+
+
+        <p>
+
+          My editorial work includes books and manuscripts published by
+
+          Oxford University Press, Brill, Princeton University Press,
+
+          Stanford University Press, De Gruyter, Rowman & Littlefield,
+
+          Fordham University Press, Syracuse University Press, and others.
+
+        </p>
+
+
+
+        <p>
+
+          Because I am both an editor and a scholar, I work especially well
+
+          with complex arguments, citation-heavy writing, multilingual sources,
+
+          transliteration systems, and manuscripts that require intellectual
+
+          sensitivity as well as technical polish.
+
+        </p>
+
+
+
+        <p>
+
+          I hold an MA in Editorial Studies from Boston University and am
+
+          completing a PhD in Religion at Boston University. I have also worked
+
+          as an editor at Oxford University Press Pakistan and as a senior editor
+
+          and writer at LUMS.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section id="services">
+
+    <div class="container">
+
+      <div class="section-head">
+
+        <h2>Services</h2>
+
+        <p>
+
+          Editorial support designed for manuscripts where accuracy, tone,
+
+          argument, and scholarly convention all matter.
+
+        </p>
+
+      </div>
+
+
+
+      <div class="services-grid">
+
+        <div class="service-card">
+
+          <div class="number">01</div>
+
+          <h3>Copyediting</h3>
+
+          <p>
+
+            Sentence-level refinement, grammar, clarity, flow, consistency,
+
+            citations, style, and scholarly readability.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+          <div class="number">02</div>
+
+          <h3>Proofreading</h3>
+
+          <p>
+
+            Final-stage review for errors in spelling, punctuation,
+
+            formatting, references, typography, and layout.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+          <div class="number">03</div>
+
+          <h3>Indexing</h3>
+
+          <p>
+
+            Thoughtful, reader-oriented indexes for academic books,
+
+            edited volumes, and serious nonfiction.
+
+          </p>
+
+        </div>
+
+
+
+        <div class="service-card">
+
+          <div class="number">04</div>
+
+          <h3>Manuscript Prep</h3>
+
+          <p>
+
+            Chicago, MLA, APA, transliteration consistency, bibliography
+
+            cleanup, and press-ready formatting.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="specialties">
+
+    <div class="container">
+
+      <div class="section-head">
+
+        <h2>Areas of expertise</h2>
+
+        <p>
+
+          I am especially suited to manuscripts requiring subject knowledge,
+
+          cultural literacy, and attention to scholarly detail.
+
+        </p>
+
+      </div>
+
+
+
+      <div class="chips">
+
+        <div class="chip">Religion</div>
+
+        <div class="chip">Islamic Studies</div>
+
+        <div class="chip">South Asian Studies</div>
+
+        <div class="chip">History</div>
+
+        <div class="chip">Humanities</div>
+
+        <div class="chip">Literary Studies</div>
+
+        <div class="chip">Urdu</div>
+
+        <div class="chip">Arabic Transliteration</div>
+
+        <div class="chip">Multilingual Scholarship</div>
+
+        <div class="chip">Academic Monographs</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="projects" id="projects">
+
+    <div class="container">
+
+      <div class="section-head">
+
+        <h2>Selected editorial projects</h2>
+
+        <p>
+
+          A selection of books and manuscripts I have copyedited,
+
+          proofread, or indexed.
+
+        </p>
+
+      </div>
+
+
+
+      <div class="projects-grid">
+
+        <div class="project">
+
+          <div>
+
+            <h3>Stoning as Punishment in Early Islam</h3>
+
+            <p>Oxford University Press, 2026</p>
+
+          </div>
+
+          <span class="tag">Proofreading & Indexing</span>
+
+        </div>
+
+
+
+        <div class="project">
+
+          <div>
+
+            <h3>Qurratulain Hyder on the Move</h3>
+
+            <p>Brill, 2025</p>
+
+          </div>
+
+          <span class="tag">Copyediting</span>
+
+        </div>
+
+
+
+        <div class="project">
+
+          <div>
+
+            <h3>Living Law: Women and Legality in Marinid Morocco</h3>
+
+            <p>Syracuse University Press, 2025</p>
+
+          </div>
+
+          <span class="tag">Indexing</span>
+
+        </div>
+
+
+
+        <div class="project">
+
+          <div>
+
+            <h3>Sunni Chauvinism and the Rise of Muslim Modernism</h3>
+
+            <p>Princeton University Press, 2023</p>
+
+          </div>
+
+          <span class="tag">Copyediting</span>
+
+        </div>
+
+
+
+        <div class="project">
+
+          <div>
+
+            <h3>Qaum, Mulk, Sultanat</h3>
+
+            <p>Stanford University Press, 2023</p>
+
+          </div>
+
+          <span class="tag">Indexing</span>
+
+        </div>
+
+
+
+        <div class="project">
+
+          <div>
+
+            <h3>Who Is a Muslim?</h3>
+
+            <p>Fordham University Press, 2021</p>
+
+          </div>
+
+          <span class="tag">Indexing</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <section class="contact" id="contact">
+
+    <div class="container">
+
+      <h2>Let’s discuss your manuscript.</h2>
+
+      <p>
+
+        I welcome inquiries from scholars, publishers, and independent authors.
+
+        Please include your manuscript type, word count, timeline, and the
+
+        editorial service you need.
+
+      </p>
+
+
+
+      <a class="email" href="mailto:ateebgul@bu.edu">ateebgul@bu.edu</a>
+
+    </div>
+
+  </section>
+
+
+
+  <footer>
+
+    <div class="container footer-inner">
+
+      <div>© 2026 Ateeb Gul</div>
+
+      <div>Scholarly Editing · Proofreading · Indexing</div>
+
+    </div>
+
+  </footer>
+
+
+
+</body>
+
+</html>
